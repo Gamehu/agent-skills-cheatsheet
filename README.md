@@ -1,6 +1,6 @@
 # Agent Skills Cheatsheet
 
-> Version v3.8 · Data as of 2026-11-30 · Covers 113 entries with verifiable sources
+> Version v3.9 · Data as of 2026-12-01 · Covers 121 entries with verifiable sources
 
 A daily-updated, evidence-annotated guide to **agent skills** — the SKILL.md packages, plugin collections, frameworks, scanners and creation tools that extend coding agents such as Claude Code, Codex, Cursor, OpenCode and Gemini CLI.
 
@@ -17,7 +17,7 @@ Agent skills are becoming infrastructure: in October 2026 the GitHub trending ch
    - 🎨 Design & UI — design vocabularies and anti-"AI-slop" skills for coding agents
    - 💻 Coding practice — engineering-style and methodology skills that change how an agent writes code
    - 🔬 Research & knowledge — domain skill packs (science, code knowledge graphs)
-   - 🏛️ Official & platform collections — first-party skill/plugin catalogs from Anthropic, Google, Cursor, Salesforce…
+   - 🏛️ Official & platform collections — first-party skill/plugin catalogs from Anthropic, OpenAI, Google, Vercel, Cursor, Salesforce…
    - 🧰 Harness & frameworks — skill frameworks and harness-tuning systems that organize many skills
    - 🛠️ Skill creation & tooling — tools that generate or capture new skills for you
 3. **Check the entry fields** — every entry states, in plain language: what it does (the problem and the mechanism, in one sentence), what form it takes (single skill / collection / framework / scanner / creation tool), which agents it works with, its license, a dated star snapshot, and when it was first collected here.
@@ -36,4 +36,4 @@ The cheatsheet text is published under **CC BY 4.0** — share and adapt freely 
 
 ---
 
-*Maintained daily. Last sync: 2026-11-30.*
+*Maintained daily. Last sync: 2026-12-01.*
