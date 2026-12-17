@@ -1,6 +1,6 @@
 # Agent Skills Cheatsheet
 
-> Version v5.4 · Data as of 2026-12-16 · Covers 174 entries with verifiable sources
+> Version v5.5 · Data as of 2026-12-17 · Covers 177 entries with verifiable sources
 
 A daily-updated, evidence-annotated guide to **agent skills** — the SKILL.md packages, plugin collections, frameworks, scanners and creation tools that extend coding agents such as Claude Code, Codex, Cursor, OpenCode and Gemini CLI.
 
@@ -36,4 +36,4 @@ The cheatsheet text is published under **CC BY 4.0** — share and adapt freely 
 
 ---
 
-*Maintained daily. Last sync: 2026-12-16.*
+*Maintained daily. Last sync: 2026-12-17.*
